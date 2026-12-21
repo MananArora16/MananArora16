@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="512" viewBox="0 0 880 512" role="img" aria-label="About Manan Arora">
+<defs>
+  <linearGradient id="gradAlight" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6D55E8"/><stop offset=".5" stop-color="#2F7DE1"/><stop offset="1" stop-color="#0E9B8A"/>
+    <animate attributeName="x1" values="0;.25;0" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1;.75;1" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="washAlight" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6D55E8" stop-opacity=".18"/>
+    <stop offset=".55" stop-color="#2F7DE1" stop-opacity=".14"/>
+    <stop offset="1" stop-color="#0E9B8A" stop-opacity=".14"/>
+  </linearGradient>
+  <radialGradient id="blobVAlight"><stop offset="0" stop-color="#6D55E8" stop-opacity="0.34"/><stop offset="1" stop-color="#6D55E8" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blobTAlight"><stop offset="0" stop-color="#0E9B8A" stop-opacity="0.272"/><stop offset="1" stop-color="#0E9B8A" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blobPAlight"><stop offset="0" stop-color="#E07B39" stop-opacity="0.18700000000000003"/><stop offset="1" stop-color="#E07B39" stop-opacity="0"/></radialGradient>
+  <clipPath id="cardAlight"><rect x="24" y="12" width="832" height="488" rx="24"/></clipPath>
+  </defs>
+<style>
+  text{font-family:-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#191D33}
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
+  .fu{animation:fu .9s cubic-bezier(.22,.8,.3,1) both}
+  @keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+  .drift1{animation:drift1 14s ease-in-out infinite alternate}
+  .drift2{animation:drift2 17s ease-in-out infinite alternate}
+  @keyframes drift1{from{transform:translate(0,0)}to{transform:translate(46px,26px)}}
+  @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-52px,-20px)}}
+  .pulse{animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .caret{animation:pulse 1.1s steps(1) infinite}
+  .role{opacity:0;animation:role 12s ease-in-out infinite}
+  .role0{opacity:1}
+  @keyframes role{0%{opacity:0;transform:translateY(8px)}3%{opacity:1;transform:translateY(0)}22%{opacity:1}26%,100%{opacity:0;transform:translateY(-8px)}}
+  .zoom{transform-box:fill-box;transform-origin:50% 38%;animation:zoom 13s ease-in-out infinite alternate}
+  @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+  .float{animation:float 5.5s ease-in-out infinite alternate}
+  @keyframes float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+  .bar{transform-box:fill-box;transform-origin:left center;animation:bar 1.1s cubic-bezier(.22,.8,.3,1) both}
+  @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  .shine{animation:shine 5.5s ease-in-out 1.2s both}
+  @keyframes shine{from{transform:translateX(-260px) skewX(-18deg);opacity:0}25%{opacity:.14}to{transform:translateX(980px) skewX(-18deg);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.role{opacity:0}.role0{opacity:1}}
+  </style>
+<g clip-path="url(#cardAlight)">
+<rect x="24" y="12" width="832" height="488" rx="24" fill="#FFFFFF"/>
+<rect x="24" y="12" width="832" height="488" rx="24" fill="url(#washAlight)"/>
+<circle class="drift1" cx="150" cy="30" r="240" fill="url(#blobVAlight)"/>
+<circle class="drift2" cx="790" cy="472" r="260" fill="url(#blobTAlight)"/>
+<circle class="drift1" cx="470" cy="542" r="200" fill="url(#blobPAlight)"/>
+<g class="fu">
+  <text x="68" y="74" font-size="11.5" letter-spacing="3.2" font-weight="700" fill="#6D55E8" class="mono">ABOUT</text>
+  <text x="812" y="74" font-size="11.5" letter-spacing="2" text-anchor="end" fill="#7A80A0" class="mono">GURUGRAM, INDIA · 3 YEARS</text>
+  <text x="68" y="112" font-size="32" font-weight="800" letter-spacing="-.5">About Me</text>
+  <rect x="68" y="128" width="744" height="1.5" fill="#DDDFF2"/>
+  <rect class="bar" x="68" y="127" width="72" height="3.5" rx="1.75" fill="#6D55E8" style="animation-delay:.25s"/>
+  </g>
+  <text class="fu" x="68" y="176" font-size="15.5" fill="#4A5070" style="animation-delay:0.2s">I&#8217;m a software developer with <tspan font-weight="700" fill="#6D55E8">3 years</tspan> of experience building</text><text class="fu" x="68" y="202" font-size="15.5" fill="#4A5070" style="animation-delay:0.27s">production web applications in <tspan font-weight="700" fill="#2F7DE1">React, Next.js, Vue and Nuxt</tspan>.</text><text class="fu" x="68" y="228" font-size="15.5" fill="#4A5070" style="animation-delay:0.34s">My work sits where users feel it most — rendering speed,</text><text class="fu" x="68" y="254" font-size="15.5" fill="#4A5070" style="animation-delay:0.41000000000000003s">bundle size, SEO, and component systems that stay</text><text class="fu" x="68" y="280" font-size="15.5" fill="#4A5070" style="animation-delay:0.48000000000000004s">consistent across dozens of pages.</text><text class="fu" x="68" y="332" font-size="15.5" fill="#4A5070" style="animation-delay:0.45s">At <tspan font-weight="700">Webreinvent</tspan> I build Nuxt 4 platforms on an atomic</text><text class="fu" x="68" y="358" font-size="15.5" fill="#4A5070" style="animation-delay:0.52s">library spanning <tspan font-weight="700" fill="#E07B39">50+ pages</tspan>, cutting feature build time by</text><text class="fu" x="68" y="384" font-size="15.5" fill="#4A5070" style="animation-delay:0.5900000000000001s">40% while holding Lighthouse scores above 90. Before</text><text class="fu" x="68" y="410" font-size="15.5" fill="#4A5070" style="animation-delay:0.66s">that, at <tspan font-weight="700">Save Max</tspan>, I built the React CRM behind a</text><text class="fu" x="68" y="436" font-size="15.5" fill="#4A5070" style="animation-delay:0.73s"><tspan font-weight="700" fill="#0E9B8A">100,000+ lead</tspan> pipeline — role-based access, audit-logged</text><text class="fu" x="68" y="462" font-size="15.5" fill="#4A5070" style="animation-delay:0.8s">transfers and dashboards sales leadership actually used.</text>
+  <line x1="524" y1="160" x2="524" y2="440" stroke="#DDDFF2"/>
+  <g class="fu" style="animation-delay:0.35s">
+      <rect class="bar" x="548" y="168" width="4" height="42" rx="2" fill="#6D55E8" style="animation-delay:0.4s"/>
+      <text x="568" y="182" font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#7A80A0" class="mono">CURRENTLY</text>
+      <text x="568" y="206" font-size="14.5" font-weight="650">Software Developer, Webreinvent</text></g><g class="fu" style="animation-delay:0.47s">
+      <rect class="bar" x="548" y="230" width="4" height="42" rx="2" fill="#2F7DE1" style="animation-delay:0.52s"/>
+      <text x="568" y="244" font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#7A80A0" class="mono">PREVIOUSLY</text>
+      <text x="568" y="268" font-size="14.5" font-weight="650">Frontend Developer, Save Max</text></g><g class="fu" style="animation-delay:0.59s">
+      <rect class="bar" x="548" y="292" width="4" height="42" rx="2" fill="#0E9B8A" style="animation-delay:0.64s"/>
+      <text x="568" y="306" font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#7A80A0" class="mono">EDUCATION</text>
+      <text x="568" y="330" font-size="14.5" font-weight="650">B.Tech CSE · 8.37 CGPA</text></g><g class="fu" style="animation-delay:0.71s">
+      <rect class="bar" x="548" y="354" width="4" height="42" rx="2" fill="#E07B39" style="animation-delay:0.76s"/>
+      <text x="568" y="368" font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#7A80A0" class="mono">RECOGNITION</text>
+      <text x="568" y="392" font-size="14.5" font-weight="650">Top 10 Team Lead, SIH 2023</text></g>
+<rect class="shine" x="0" y="0" width="150" height="512" fill="#fff" opacity="0"/>
+</g>
+<rect x="24.5" y="12.5" width="831" height="487" rx="24" fill="none" stroke="#DDDFF2"/>
+<g clip-path="url(#cardAlight)"><rect x="24" y="12" width="832" height="4" fill="url(#gradAlight)"/></g>
+</svg>

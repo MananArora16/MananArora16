@@ -33,11 +33,12 @@
       "value": "mananarora1606@gmail.com"
     }
   ],
-  "location": "Gurugram, Haryana, India",
+  "location": "Gurugram, India",
   "name": "Manan Arora",
   "portrait": {
     "type": "photo",
-    "note": "Drop a portrait at profile/avatar.jpg and re-run node profile/render.mjs; it is embedded (base64, rounded clip) in the hero. Until then an elegant placeholder is drawn."
+    "file": "profile/avatar.jpg",
+    "note": "Embedded base64 in banner SVGs by render.mjs; avatar.jpg itself is binary and need not be pushed for the README to display, but keep it in the repo if regenerating via Actions."
   },
   "previousRole": "Frontend Developer at Save Max Real Estate Brokerage",
   "projects": [
@@ -468,5 +469,12 @@
       ]
     }
   ],
-  "experienceYears": 3
+  "experienceYears": 3,
+  "version": "v6",
+  "sections": [
+    "banner",
+    "about",
+    "stack",
+    "projects"
+  ]
 }
