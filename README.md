@@ -2,17 +2,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v7/header-dark.svg">
-  <img src="assets/v7/header-light.svg" alt="Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience." width="880">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v7/career-dark.svg">
-  <img src="assets/v7/career-light.svg" alt="Career: Software Developer at Webreinvent Technologies since May 2025; previously Frontend Developer and intern at Save Max Real Estate. B.Tech CSE, Kurukshetra University, 8.37 CGPA. Gurugram, India." width="880">
+  <img src="assets/v7/header-light.svg" alt="Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience building web products at scale." width="880">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v7/stack-dark.svg">
   <img src="assets/v7/stack-light.svg" alt="Tech Stack: React, Next.js, Vue, Nuxt, TypeScript, Tailwind CSS, Redux Toolkit, Pinia, Node.js and Figma." width="880">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v7/career-dark.svg">
+  <img src="assets/v7/career-light.svg" alt="Career: Software Developer at Webreinvent Technologies since May 2025; previously Frontend Developer and intern at Save Max Real Estate. B.Tech CSE, Kurukshetra University, 8.37 CGPA. Gurugram, India." width="880">
 </picture>
 
 <a href="https://github.com/MananArora16?tab=repositories">
