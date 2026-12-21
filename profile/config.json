@@ -1,1 +1,190 @@
-{"about":["2+ years building production web apps with React, Next.js, Vue and Nuxt","Software Developer @ Webreinvent Technologies since May 2025","Previously Frontend Developer @ Save Max Real Estate","Lighthouse 90+ · Core Web Vitals · SSR / SSG · technical SEO","Nuxt 2 to 3/4 migrations · bundle size -30%","Atomic component libraries · feature dev time -40%","B.Tech CSE, Kurukshetra University · CGPA 8.37"],"currentRole":"Software Developer at Webreinvent Technologies (since May 2025)","education":"B.Tech CSE, Kurukshetra University · CGPA 8.37","email":"mananarora1606@gmail.com","links":[{"label":"LinkedIn","url":"https://www.linkedin.com/in/mananarora1606","value":"in/mananarora1606"},{"label":"GitHub","url":"https://github.com/MananArora16","value":"@MananArora16"},{"label":"X / Twitter","url":"https://x.com/Manan_Aroraa","value":"@Manan_Aroraa"},{"label":"Email","url":"mailto:mananarora1606@gmail.com","value":"mananarora1606@gmail.com"}],"location":"Panipat, Haryana, India","name":"Manan Arora","portrait":{"initials":"MA","note":"No photo was provided, so the header uses a pixel-square MA monogram. To use a real portrait later, add avatar.jpg (clear face, plain light background) and extend render.mjs to sample it into a 40x40 square grid.","type":"pixel-monogram"},"previousRole":"Frontend Developer at Save Max Real Estate Brokerage","projects":[{"detail":"Nuxt 4 · Vue 3 · Tailwind · PrimeVue","metric":"Lighthouse 90+ · sub-2s FCP · 50+ pages","name":"Webreinvent Corporate Website"},{"detail":"Nuxt 3/4 · Pinia · Composition API","metric":"Nuxt 2→3/4 migration · bundle -30% · CLS < 0.1","name":"Toolstation E-Commerce"},{"detail":"React · Redux Toolkit · REST APIs","metric":"100,000+ leads · RBAC · analytics dashboards","name":"Enterprise CRM Platform"},{"detail":"React · Node.js · MongoDB · SCSS","metric":"Drag-and-drop · 15+ pages · lead capture +30%","name":"Landing Page Builder"}],"role":"Frontend / Full-Stack Developer","stack":["React","Next.js","Vue","Nuxt","TypeScript","Tailwind CSS","Redux Toolkit","Pinia","Node.js","Figma"],"tagline":"React · Next.js · Vue · Nuxt — fast, SEO-optimised web products","username":"MananArora16"}
+{
+  "about": [
+    "2+ years building production web apps with React, Next.js, Vue and Nuxt",
+    "Software Developer @ Webreinvent Technologies since May 2025",
+    "Previously Frontend Developer @ Save Max Real Estate",
+    "Lighthouse 90+ · Core Web Vitals · SSR / SSG · technical SEO",
+    "Nuxt 2 to 3/4 migrations · bundle size -30%",
+    "Atomic component libraries · feature dev time -40%",
+    "B.Tech CSE, Kurukshetra University · CGPA 8.37"
+  ],
+  "currentRole": "Software Developer at Webreinvent Technologies (since May 2025)",
+  "education": "B.Tech CSE, Kurukshetra University · CGPA 8.37",
+  "email": "mananarora1606@gmail.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mananarora1606",
+      "value": "in/mananarora1606"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MananArora16",
+      "value": "@MananArora16"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://x.com/Manan_Aroraa",
+      "value": "@Manan_Aroraa"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mananarora1606@gmail.com",
+      "value": "mananarora1606@gmail.com"
+    }
+  ],
+  "location": "Panipat, Haryana, India",
+  "name": "Manan Arora",
+  "portrait": {
+    "initials": "MA",
+    "type": "holographic-monogram",
+    "note": "No photo was provided, so the hero uses an MA monogram orb. To use a real portrait later, add avatar.jpg and extend render.mjs."
+  },
+  "previousRole": "Frontend Developer at Save Max Real Estate Brokerage",
+  "projects": [
+    {
+      "detail": "Nuxt 4 · Vue 3 · Tailwind · PrimeVue",
+      "metric": "Lighthouse 90+ · sub-2s FCP · 50+ pages",
+      "name": "Webreinvent Corporate Website"
+    },
+    {
+      "detail": "Nuxt 3/4 · Pinia · Composition API",
+      "metric": "Nuxt 2 to 3/4 migration · bundle -30% · CLS < 0.1",
+      "name": "Toolstation E-Commerce"
+    },
+    {
+      "detail": "React · Redux Toolkit · REST APIs",
+      "metric": "100,000+ leads · RBAC · analytics dashboards",
+      "name": "Enterprise CRM Platform"
+    },
+    {
+      "detail": "React · Node.js · MongoDB · SCSS",
+      "metric": "Drag-and-drop · 15+ pages · lead capture +30%",
+      "name": "Landing Page Builder"
+    }
+  ],
+  "role": "Frontend / Full-Stack Developer",
+  "stack": [
+    "React",
+    "Next.js",
+    "Vue",
+    "Nuxt",
+    "TypeScript",
+    "Tailwind CSS",
+    "Redux Toolkit",
+    "Pinia",
+    "Node.js",
+    "Figma"
+  ],
+  "tagline": "React · Next.js · Vue · Nuxt — fast, SEO-optimised web products",
+  "username": "MananArora16",
+  "heroRoles": [
+    "Frontend Engineer",
+    "Nuxt & React Specialist",
+    "Performance-obsessed UI Builder"
+  ],
+  "impact": [
+    [
+      "100K+",
+      "leads CRM shipped"
+    ],
+    [
+      "-30%",
+      "bundle size"
+    ],
+    [
+      "40%",
+      "faster features"
+    ],
+    [
+      "sub-2s",
+      "First Contentful Paint"
+    ]
+  ],
+  "stackGroups": [
+    [
+      "Core",
+      [
+        "React",
+        "Next.js",
+        "Vue",
+        "Nuxt",
+        "TypeScript"
+      ]
+    ],
+    [
+      "UI & State",
+      [
+        "Tailwind CSS",
+        "Redux Toolkit",
+        "Pinia",
+        "PrimeVue",
+        "Material UI"
+      ]
+    ],
+    [
+      "Backend & APIs",
+      [
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "MongoDB"
+      ]
+    ],
+    [
+      "Craft",
+      [
+        "Performance",
+        "SEO",
+        "Accessibility",
+        "Figma",
+        "CI/CD"
+      ]
+    ]
+  ],
+  "career": [
+    {
+      "years": "2025 — Now",
+      "role": "Software Developer",
+      "org": "Webreinvent Technologies",
+      "desc": [
+        "Nuxt 4 / Vue 3 platforms, atomic component library across 50+ pages,",
+        "Lighthouse 90+ and Nuxt 2 to 3/4 migrations cutting bundle size 30%."
+      ]
+    },
+    {
+      "years": "2024 — 2025",
+      "role": "Frontend Developer",
+      "org": "Save Max Real Estate",
+      "desc": [
+        "React + Redux CRM for 100,000+ leads with RBAC and analytics;",
+        "agent response efficiency +60%, lead conversion +25%."
+      ]
+    },
+    {
+      "years": "2023 — 2024",
+      "role": "Frontend Developer Intern",
+      "org": "Save Max Real Estate",
+      "desc": [
+        "10+ landing pages (+30% lead generation), reusable UI library,",
+        "page performance +45%, drag-and-drop landing page builder."
+      ]
+    },
+    {
+      "years": "Education",
+      "role": "B.Tech, Computer Science",
+      "org": "Kurukshetra University · CGPA 8.37",
+      "desc": [
+        "President, Literary Club · Head Placement Coordinator."
+      ]
+    },
+    {
+      "years": "Achievement",
+      "role": "Top 10 Team Lead",
+      "org": "Smart India Hackathon 2023",
+      "desc": [
+        "Led a team to a top-10 finish at India's national hackathon."
+      ]
+    }
+  ]
+}
