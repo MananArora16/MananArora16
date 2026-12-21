@@ -3,13 +3,13 @@
     "2+ years building production web apps with React, Next.js, Vue and Nuxt",
     "Software Developer @ Webreinvent Technologies since May 2025",
     "Previously Frontend Developer @ Save Max Real Estate",
-    "Lighthouse 90+ · Core Web Vitals · SSR / SSG · technical SEO",
-    "Nuxt 2 to 3/4 migrations · bundle size -30%",
-    "Atomic component libraries · feature dev time -40%",
-    "B.Tech CSE, Kurukshetra University · CGPA 8.37"
+    "Lighthouse 90+ \u00b7 Core Web Vitals \u00b7 SSR / SSG \u00b7 technical SEO",
+    "Nuxt 2 to 3/4 migrations \u00b7 bundle size -30%",
+    "Atomic component libraries \u00b7 feature dev time -40%",
+    "B.Tech CSE, Kurukshetra University \u00b7 CGPA 8.37"
   ],
   "currentRole": "Software Developer at Webreinvent Technologies (since May 2025)",
-  "education": "B.Tech CSE, Kurukshetra University · CGPA 8.37",
+  "education": "B.Tech CSE, Kurukshetra University \u00b7 CGPA 8.37",
   "email": "mananarora1606@gmail.com",
   "links": [
     {
@@ -36,30 +36,29 @@
   "location": "Panipat, Haryana, India",
   "name": "Manan Arora",
   "portrait": {
-    "initials": "MA",
-    "type": "holographic-monogram",
-    "note": "No photo was provided, so the hero uses an MA monogram orb. To use a real portrait later, add avatar.jpg and extend render.mjs."
+    "type": "none",
+    "note": "V3 editorial design uses no portrait/monogram."
   },
   "previousRole": "Frontend Developer at Save Max Real Estate Brokerage",
   "projects": [
     {
-      "detail": "Nuxt 4 · Vue 3 · Tailwind · PrimeVue",
-      "metric": "Lighthouse 90+ · sub-2s FCP · 50+ pages",
+      "detail": "Nuxt 4 \u00b7 Vue 3 \u00b7 Tailwind \u00b7 PrimeVue",
+      "metric": "Lighthouse 90+ \u00b7 sub-2s FCP \u00b7 50+ pages",
       "name": "Webreinvent Corporate Website"
     },
     {
-      "detail": "Nuxt 3/4 · Pinia · Composition API",
-      "metric": "Nuxt 2 to 3/4 migration · bundle -30% · CLS < 0.1",
+      "detail": "Nuxt 3/4 \u00b7 Pinia \u00b7 Composition API",
+      "metric": "Nuxt 2 to 3/4 migration \u00b7 bundle -30% \u00b7 CLS < 0.1",
       "name": "Toolstation E-Commerce"
     },
     {
-      "detail": "React · Redux Toolkit · REST APIs",
-      "metric": "100,000+ leads · RBAC · analytics dashboards",
+      "detail": "React \u00b7 Redux Toolkit \u00b7 REST APIs",
+      "metric": "100,000+ leads \u00b7 RBAC \u00b7 analytics dashboards",
       "name": "Enterprise CRM Platform"
     },
     {
-      "detail": "React · Node.js · MongoDB · SCSS",
-      "metric": "Drag-and-drop · 15+ pages · lead capture +30%",
+      "detail": "React \u00b7 Node.js \u00b7 MongoDB \u00b7 SCSS",
+      "metric": "Drag-and-drop \u00b7 15+ pages \u00b7 lead capture +30%",
       "name": "Landing Page Builder"
     }
   ],
@@ -76,7 +75,7 @@
     "Node.js",
     "Figma"
   ],
-  "tagline": "React · Next.js · Vue · Nuxt — fast, SEO-optimised web products",
+  "tagline": "React \u00b7 Next.js \u00b7 Vue \u00b7 Nuxt \u2014 fast, SEO-optimised web products",
   "username": "MananArora16",
   "heroRoles": [
     "Frontend Engineer",
@@ -144,7 +143,7 @@
   ],
   "career": [
     {
-      "years": "2025 — Now",
+      "years": "2025 \u2014 Now",
       "role": "Software Developer",
       "org": "Webreinvent Technologies",
       "desc": [
@@ -153,7 +152,7 @@
       ]
     },
     {
-      "years": "2024 — 2025",
+      "years": "2024 \u2014 2025",
       "role": "Frontend Developer",
       "org": "Save Max Real Estate",
       "desc": [
@@ -162,7 +161,7 @@
       ]
     },
     {
-      "years": "2023 — 2024",
+      "years": "2023 \u2014 2024",
       "role": "Frontend Developer Intern",
       "org": "Save Max Real Estate",
       "desc": [
@@ -173,9 +172,9 @@
     {
       "years": "Education",
       "role": "B.Tech, Computer Science",
-      "org": "Kurukshetra University · CGPA 8.37",
+      "org": "Kurukshetra University \u00b7 CGPA 8.37",
       "desc": [
-        "President, Literary Club · Head Placement Coordinator."
+        "President, Literary Club \u00b7 Head Placement Coordinator."
       ]
     },
     {
@@ -186,5 +185,107 @@
         "Led a team to a top-10 finish at India's national hackathon."
       ]
     }
+  ],
+  "stackV3": [
+    [
+      "Core",
+      [
+        [
+          "react",
+          "React",
+          "CRM, dashboards"
+        ],
+        [
+          "nextdotjs",
+          "Next.js",
+          "SSR, SEO"
+        ],
+        [
+          "vuedotjs",
+          "Vue",
+          "Composition API"
+        ],
+        [
+          "nuxt",
+          "Nuxt",
+          "SSR, migrations"
+        ]
+      ]
+    ],
+    [
+      "UI & state",
+      [
+        [
+          "tailwindcss",
+          "Tailwind CSS",
+          "Utility-first UI"
+        ],
+        [
+          "redux",
+          "Redux Toolkit",
+          "State at scale"
+        ],
+        [
+          "pinia",
+          "Pinia",
+          "Vue state"
+        ],
+        [
+          "primevue",
+          "PrimeVue",
+          "Component library"
+        ]
+      ]
+    ],
+    [
+      "Language & backend",
+      [
+        [
+          "typescript",
+          "TypeScript",
+          "Typed components"
+        ],
+        [
+          "javascript",
+          "JavaScript",
+          "ES6+, async data"
+        ],
+        [
+          "nodedotjs",
+          "Node.js",
+          "APIs, tooling"
+        ],
+        [
+          "express",
+          "Express",
+          "REST services"
+        ]
+      ]
+    ],
+    [
+      "Tooling",
+      [
+        [
+          "figma",
+          "Figma",
+          "Design handoff"
+        ],
+        [
+          "vite",
+          "Vite",
+          "Build tooling"
+        ],
+        [
+          "git",
+          "Git",
+          "Version control"
+        ],
+        [
+          "githubactions",
+          "GitHub Actions",
+          "CI/CD pipelines"
+        ]
+      ]
+    ]
   ]
 }
