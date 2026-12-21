@@ -1,22 +1,52 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v6/banner-dark.svg">
-  <img src="assets/v6/banner-light.svg" alt="Manan Arora — Software Developer and Full-Stack Developer at Webreinvent Technologies, Gurugram, India. 3 years building fast, search-friendly web products in React, Next.js, Vue and Nuxt. 100K+ leads CRM shipped, Lighthouse 90+, JS bundle down 30%, 50+ pages on one component system. Connect: LinkedIn in/mananarora1606, GitHub @MananArora16, X @Manan_Aroraa, email mananarora1606@gmail.com." width="880">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v6/about-dark.svg">
-  <img src="assets/v6/about-light.svg" alt="About Manan Arora: software developer with 3 years of experience shipping production web applications in React, Next.js, Vue and Nuxt, specialising in rendering speed, bundle size, SEO and component systems. At Webreinvent he builds Nuxt 4 platforms on an atomic library across 50+ pages, cutting feature build time 40% at Lighthouse 90+. Previously at Save Max he built the React CRM behind a 100,000+ lead pipeline. B.Tech CSE, 8.37 CGPA. Top 10 Team Lead, Smart India Hackathon 2023." width="880">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v6/stack-dark.svg">
-  <img src="assets/v6/stack-light.svg" alt="Tech stack: React, Next.js, Vue, Nuxt, Tailwind CSS, Redux Toolkit, Pinia, PrimeVue, TypeScript, JavaScript, Node.js, Express, Figma, Vite, Git and GitHub Actions — 16 tools used in production." width="880">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v6/projects-dark.svg">
-  <img src="assets/v6/projects-light.svg" alt="Selected projects: Webreinvent Corporate Website (Nuxt 4, Lighthouse 90+, sub-2s FCP, 50+ pages), Toolstation E-Commerce (Nuxt 2 to 3/4 migration, JS bundle down 30%), Enterprise CRM Platform (React, 100K+ leads, agent response +60%, conversion +25%), Landing Page Builder (drag-and-drop, lead capture +30%)." width="880">
-</picture>
-
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/mananarora1606) · [GitHub](https://github.com/MananArora16) · [X](https://x.com/Manan_Aroraa) · [mananarora1606@gmail.com](mailto:mananarora1606@gmail.com) · Gurugram, India
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-1-header-dark.svg">
+  <img src="assets/card-1-header-light.svg" alt="Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue and Nuxt." width="880">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-2-about-dark.svg">
+  <img src="assets/card-2-about-light.svg" alt="About Manan Arora, shown as a git log: 2+ years with React, Next.js, Vue and Nuxt; Software Developer at Webreinvent Technologies; Lighthouse 90+; B.Tech CSE, Kurukshetra University." width="880">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-3-stack-dark.svg">
+  <img src="assets/card-3-stack-light.svg" alt="Tech stack: React, Next.js, Vue, Nuxt, TypeScript, Tailwind CSS, Redux Toolkit, Pinia, Node.js and Figma." width="880">
+</picture>
+
+<a href="https://github.com/MananArora16?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-4-projects-dark.svg">
+  <img src="assets/card-4-projects-light.svg" alt="Featured projects: Webreinvent Corporate Website, Toolstation E-Commerce, Enterprise CRM Platform and Landing Page Builder. Click to view repositories." width="880">
+</picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-5-stats-dark.svg">
+  <img src="assets/card-5-stats-light.svg" alt="GitHub stats for MananArora16, updated daily." width="880">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-6-languages-dark.svg">
+  <img src="assets/card-6-languages-light.svg" alt="Top languages shown as 100 squares, where one square equals one percent." width="880">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-7-contributions-dark.svg">
+  <img src="assets/card-7-contributions-light.svg" alt="A year of GitHub contributions as squares, with the longest streak highlighted. Updates daily." width="880">
+</picture>
+
+<a href="https://www.linkedin.com/in/mananarora1606">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-8-links-dark.svg">
+  <img src="assets/card-8-links-light.svg" alt="Links: LinkedIn in/mananarora1606, GitHub @MananArora16, X @Manan_Aroraa, email mananarora1606@gmail.com." width="880">
+</picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-9-footer-dark.svg">
+  <img src="assets/card-9-footer-light.svg" alt="git push origin main — Everything up-to-date." width="880">
+</picture>
 
 </div>
