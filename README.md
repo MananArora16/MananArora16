@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v7/header-dark.svg">
-  <img src="assets/v7/header-light.svg" alt="Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience building web products at scale." width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v7/header-ma-dark.svg">
+  <img src="assets/v7/header-ma-light.svg" alt="Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience building web products at scale." width="880">
 </picture>
 
 <picture>

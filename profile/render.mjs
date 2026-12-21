@@ -301,7 +301,7 @@ function links(t) {
 }
 
 mkdirSync(join(root, "assets/v7"), { recursive: true });
-const sections = { header, career, stack, projects, links };
+const sections = { "header-ma": header, career, stack, projects, links };
 for (const [name, fn] of Object.entries(sections)) {
   for (const [themeName, t] of Object.entries(THEMES)) {
     writeFileSync(join(root, `assets/v7/${name}-${themeName}.svg`), fn(t) + "\n");
@@ -315,7 +315,7 @@ const pic = (name, alt) => `<picture>
 
 const readme = `<div align="center">
 
-${pic("header", "Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience building web products at scale.")}
+${pic("header-ma", "Manan Arora — Frontend / Full-Stack Developer. React, Next.js, Vue, Nuxt, TypeScript. 3 years of experience building web products at scale.")}
 
 ${pic("stack", "Tech Stack: React, Next.js, Vue, Nuxt, TypeScript, Tailwind CSS, Redux Toolkit, Pinia, Node.js and Figma.")}
 
