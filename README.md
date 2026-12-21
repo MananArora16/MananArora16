@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-2-about-dark.svg">
-  <img src="assets/card-2-about-light.svg" alt="About Manan Arora, shown as a git log: 2+ years with React, Next.js, Vue and Nuxt; Software Developer at Webreinvent Technologies; Lighthouse 90+; B.Tech CSE, Kurukshetra University." width="880">
+  <img src="assets/card-2-about-light.svg" alt="About Manan Arora, shown as a git log: 3 years with React, Next.js, Vue and Nuxt; Software Developer at Webreinvent Technologies; Lighthouse 90+; B.Tech CSE, Kurukshetra University." width="880">
 </picture>
 
 <picture>
