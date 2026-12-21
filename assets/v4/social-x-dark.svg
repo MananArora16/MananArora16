@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="54" viewBox="0 0 204 54" role="img" aria-label="X: @Manan_Aroraa">
+<title>X: @Manan_Aroraa</title>
+<style>
+  .fade{animation:up .65s ease both}
+  .rule{transform-origin:left center;animation:draw .9s ease both}
+  .draw{transform-box:fill-box;transform-origin:left center;animation:draw .9s ease both}
+  .drawy{transform-box:fill-box;transform-origin:center top;animation:drawy .8s ease both}
+  .blink{animation:blink 1.6s steps(1) infinite}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes drawy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="204" height="54" fill="#242933"/>
+<rect x="0.5" y="0.5" width="203" height="53" rx="3" fill="#2E3440" stroke="#434C5E"/><g transform="translate(16 15) scale(1)"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="#ECEFF4"/></g><text x="54" y="25" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="650" fill="#ECEFF4">X</text><text x="54" y="43" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="400" fill="#A9B4C6">@Manan_Aroraa</text>
+</svg>

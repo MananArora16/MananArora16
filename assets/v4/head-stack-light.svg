@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" role="img" aria-label="Stack — 16 tools · used in production">
+<title>Stack — 16 tools · used in production</title>
+<style>
+  .fade{animation:up .65s ease both}
+  .rule{transform-origin:left center;animation:draw .9s ease both}
+  .draw{transform-box:fill-box;transform-origin:left center;animation:draw .9s ease both}
+  .drawy{transform-box:fill-box;transform-origin:center top;animation:drawy .8s ease both}
+  .blink{animation:blink 1.6s steps(1) infinite}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes drawy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="880" height="122" fill="#ECEFF4"/>
+<text x="40" y="94" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="86" font-weight="800" fill="none" stroke="#AEBBD0" stroke-width="1.3" letter-spacing="-2" class="fade" style="animation-delay:0s">02</text><text x="158" y="40" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#4E7E7D" letter-spacing="2.4" class="fade" style="animation-delay:0.08s">TECHNOLOGY</text><text x="156" y="82" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="750" fill="#2E3440" letter-spacing="-1" class="fade" style="animation-delay:0.14s">Stack</text><rect x="826" y="28" width="10" height="10" fill="#4E7E7D" class="fade" style="animation-delay:0.2s"/><text x="814" y="38" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="400" fill="#4C566A" letter-spacing="1.6" text-anchor="end" class="fade" style="animation-delay:0.2s">16 TOOLS · USED IN PRODUCTION</text><rect x="44" y="106" width="792" height="2" fill="#2E3440" class="draw" style="animation-delay:0.1s"/><rect x="44" y="106" width="120" height="2" fill="#4E7E7D" class="draw" style="animation-delay:0.45s"/>
+</svg>

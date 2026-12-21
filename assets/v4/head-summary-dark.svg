@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" role="img" aria-label="Professional summary — the short version">
+<title>Professional summary — the short version</title>
+<style>
+  .fade{animation:up .65s ease both}
+  .rule{transform-origin:left center;animation:draw .9s ease both}
+  .draw{transform-box:fill-box;transform-origin:left center;animation:draw .9s ease both}
+  .drawy{transform-box:fill-box;transform-origin:center top;animation:drawy .8s ease both}
+  .blink{animation:blink 1.6s steps(1) infinite}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes drawy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="880" height="122" fill="#242933"/>
+<text x="40" y="94" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="86" font-weight="800" fill="none" stroke="#4C566A" stroke-width="1.3" letter-spacing="-2" class="fade" style="animation-delay:0s">00</text><text x="158" y="40" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#B48EAD" letter-spacing="2.4" class="fade" style="animation-delay:0.08s">WHO I AM</text><text x="156" y="82" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="750" fill="#ECEFF4" letter-spacing="-1" class="fade" style="animation-delay:0.14s">Professional summary</text><rect x="826" y="28" width="10" height="10" fill="#B48EAD" class="fade" style="animation-delay:0.2s"/><text x="814" y="38" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="400" fill="#A9B4C6" letter-spacing="1.6" text-anchor="end" class="fade" style="animation-delay:0.2s">THE SHORT VERSION</text><rect x="44" y="106" width="792" height="2" fill="#ECEFF4" class="draw" style="animation-delay:0.1s"/><rect x="44" y="106" width="120" height="2" fill="#B48EAD" class="draw" style="animation-delay:0.45s"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="54" viewBox="0 0 204 54" role="img" aria-label="Email: mananarora1606@gmail.com">
+<title>Email: mananarora1606@gmail.com</title>
+<style>
+  .fade{animation:up .65s ease both}
+  .rule{transform-origin:left center;animation:draw .9s ease both}
+  .draw{transform-box:fill-box;transform-origin:left center;animation:draw .9s ease both}
+  .drawy{transform-box:fill-box;transform-origin:center top;animation:drawy .8s ease both}
+  .blink{animation:blink 1.6s steps(1) infinite}
+  .pulse{animation:pulse 2s ease-in-out infinite}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes drawy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="204" height="54" fill="#ECEFF4"/>
+<rect x="0.5" y="0.5" width="203" height="53" rx="3" fill="#F4F6FA" stroke="#CBD5E4"/><g transform="translate(16 15) scale(1)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></g><text x="54" y="25" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="650" fill="#2E3440">Email</text><text x="54" y="43" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9.8" font-weight="400" fill="#4C566A">mananarora1606@gmail.com</text>
+</svg>
