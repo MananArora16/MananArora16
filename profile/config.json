@@ -1,15 +1,15 @@
 {
   "about": [
-    "2+ years building production web apps with React, Next.js, Vue and Nuxt",
+    "3 years building production web apps with React, Next.js, Vue and Nuxt",
     "Software Developer @ Webreinvent Technologies since May 2025",
     "Previously Frontend Developer @ Save Max Real Estate",
-    "Lighthouse 90+ · Core Web Vitals · SSR / SSG · technical SEO",
-    "Nuxt 2 to 3/4 migrations · bundle size -30%",
-    "Atomic component libraries · feature dev time -40%",
-    "B.Tech CSE, Kurukshetra University · CGPA 8.37"
+    "Lighthouse 90+ \u00b7 Core Web Vitals \u00b7 SSR / SSG \u00b7 technical SEO",
+    "Nuxt 2 to 3/4 migrations \u00b7 bundle size -30%",
+    "Atomic component libraries \u00b7 feature dev time -40%",
+    "B.Tech CSE, Kurukshetra University \u00b7 CGPA 8.37"
   ],
   "currentRole": "Software Developer at Webreinvent Technologies (since May 2025)",
-  "education": "B.Tech CSE, Kurukshetra University · CGPA 8.37",
+  "education": "B.Tech CSE, Kurukshetra University \u00b7 CGPA 8.37",
   "email": "mananarora1606@gmail.com",
   "links": [
     {
@@ -33,36 +33,36 @@
       "value": "mananarora1606@gmail.com"
     }
   ],
-  "location": "Panipat, Haryana, India",
+  "location": "Gurugram, Haryana, India",
   "name": "Manan Arora",
   "portrait": {
-    "type": "none",
-    "note": "V3 editorial design uses no portrait/monogram."
+    "type": "photo",
+    "note": "Drop a portrait at profile/avatar.jpg and re-run node profile/render.mjs; it is embedded (base64, rounded clip) in the hero. Until then an elegant placeholder is drawn."
   },
   "previousRole": "Frontend Developer at Save Max Real Estate Brokerage",
   "projects": [
     {
-      "detail": "Nuxt 4 · Vue 3 · Tailwind · PrimeVue",
-      "metric": "Lighthouse 90+ · sub-2s FCP · 50+ pages",
+      "detail": "Nuxt 4 \u00b7 Vue 3 \u00b7 Tailwind \u00b7 PrimeVue",
+      "metric": "Lighthouse 90+ \u00b7 sub-2s FCP \u00b7 50+ pages",
       "name": "Webreinvent Corporate Website"
     },
     {
-      "detail": "Nuxt 3/4 · Pinia · Composition API",
-      "metric": "Nuxt 2 to 3/4 migration · bundle -30% · CLS < 0.1",
+      "detail": "Nuxt 3/4 \u00b7 Pinia \u00b7 Composition API",
+      "metric": "Nuxt 2 to 3/4 migration \u00b7 bundle -30% \u00b7 CLS < 0.1",
       "name": "Toolstation E-Commerce"
     },
     {
-      "detail": "React · Redux Toolkit · REST APIs",
-      "metric": "100,000+ leads · RBAC · analytics dashboards",
+      "detail": "React \u00b7 Redux Toolkit \u00b7 REST APIs",
+      "metric": "100,000+ leads \u00b7 RBAC \u00b7 analytics dashboards",
       "name": "Enterprise CRM Platform"
     },
     {
-      "detail": "React · Node.js · MongoDB · SCSS",
-      "metric": "Drag-and-drop · 15+ pages · lead capture +30%",
+      "detail": "React \u00b7 Node.js \u00b7 MongoDB \u00b7 SCSS",
+      "metric": "Drag-and-drop \u00b7 15+ pages \u00b7 lead capture +30%",
       "name": "Landing Page Builder"
     }
   ],
-  "role": "Frontend / Full-Stack Developer",
+  "role": "Software Developer \u00b7 Full-Stack Developer",
   "stack": [
     "React",
     "Next.js",
@@ -75,7 +75,7 @@
     "Node.js",
     "Figma"
   ],
-  "tagline": "React · Next.js · Vue · Nuxt — fast, SEO-optimised web products",
+  "tagline": "React \u00b7 Next.js \u00b7 Vue \u00b7 Nuxt \u2014 fast, SEO-optimised web products",
   "username": "MananArora16",
   "heroRoles": [
     "Frontend Engineer",
@@ -143,7 +143,7 @@
   ],
   "career": [
     {
-      "years": "2025 — Now",
+      "years": "2025 \u2014 Now",
       "role": "Software Developer",
       "org": "Webreinvent Technologies",
       "desc": [
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "years": "2024 — 2025",
+      "years": "2024 \u2014 2025",
       "role": "Frontend Developer",
       "org": "Save Max Real Estate",
       "desc": [
@@ -161,7 +161,7 @@
       ]
     },
     {
-      "years": "2023 — 2024",
+      "years": "2023 \u2014 2024",
       "role": "Frontend Developer Intern",
       "org": "Save Max Real Estate",
       "desc": [
@@ -172,9 +172,9 @@
     {
       "years": "Education",
       "role": "B.Tech, Computer Science",
-      "org": "Kurukshetra University · CGPA 8.37",
+      "org": "Kurukshetra University \u00b7 CGPA 8.37",
       "desc": [
-        "President, Literary Club · Head Placement Coordinator."
+        "President, Literary Club \u00b7 Head Placement Coordinator."
       ]
     },
     {
@@ -288,36 +288,9 @@
       ]
     ]
   ],
-  "summaryV4": {
-    "statement": [
-      "I build interfaces that",
-      "stay fast after launch —"
-    ],
-    "accent": "measured, not guessed.",
-    "body": [
-      "Two years shipping production web apps in React,",
-      "Next.js, Vue and Nuxt. Most of my work is the",
-      "part users feel: rendering, bundle size, and",
-      "component systems that scale past page fifty."
-    ],
-    "principles": [
-      [
-        "Performance is a feature",
-        "Lighthouse 90+ and sub-2s FCP, held there with SSR and code-splitting."
-      ],
-      [
-        "Systems over pages",
-        "Atomic component library across 50+ pages; feature builds 40% faster."
-      ],
-      [
-        "Ship, measure, improve",
-        "Migrations at -30% bundle; CRM lead conversion up 25%."
-      ]
-    ]
-  },
   "careerV4": [
     {
-      "when": "MAY 2025 —",
+      "when": "MAY 2025 \u2014",
       "when2": "PRESENT",
       "role": "Software Developer",
       "org": "Webreinvent Technologies",
@@ -345,12 +318,12 @@
       ]
     },
     {
-      "when": "APR 2024 —",
+      "when": "APR 2024 \u2014",
       "when2": "APR 2025",
       "role": "Frontend Developer",
       "org": "Save Max Real Estate",
       "proof": [
-        "React CRM running a 100,000+ lead pipeline — RBAC, audit-logged",
+        "React CRM running a 100,000+ lead pipeline \u2014 RBAC, audit-logged",
         "transfers, KPI dashboards. Agent response +60%, conversion +25%."
       ],
       "icons": [
@@ -369,7 +342,7 @@
       ]
     },
     {
-      "when": "2023 — 2024",
+      "when": "2023 \u2014 2024",
       "when2": "INTERNSHIP",
       "role": "Frontend Developer Intern",
       "org": "Save Max Real Estate",
@@ -397,10 +370,10 @@
     {
       "n": "01",
       "title": "Webreinvent Corporate Website",
-      "meta": "WEB PLATFORM · WEBREINVENT",
+      "meta": "WEB PLATFORM \u00b7 WEBREINVENT",
       "desc": "Company site on hybrid SSR/CSR, built on one atomic component system.",
       "metric": "90+ Lighthouse",
-      "proof": "sub-2s FCP · 50+ pages, one system",
+      "proof": "sub-2s FCP \u00b7 50+ pages, one system",
       "icons": [
         [
           "nuxt",
@@ -423,10 +396,10 @@
     {
       "n": "02",
       "title": "Toolstation E-Commerce",
-      "meta": "E-COMMERCE · MIGRATION",
-      "desc": "Large storefront migrated from Nuxt 2 to Nuxt 3/4 — Composition API, Pinia.",
+      "meta": "E-COMMERCE \u00b7 MIGRATION",
+      "desc": "Large storefront migrated from Nuxt 2 to Nuxt 3/4 \u2014 Composition API, Pinia.",
       "metric": "-30% JS bundle",
-      "proof": "CLS under 0.1 · faster time to interactive",
+      "proof": "CLS under 0.1 \u00b7 faster time to interactive",
       "icons": [
         [
           "nuxt",
@@ -449,10 +422,10 @@
     {
       "n": "03",
       "title": "Enterprise CRM Platform",
-      "meta": "INTERNAL TOOL · SAVE MAX",
+      "meta": "INTERNAL TOOL \u00b7 SAVE MAX",
       "desc": "Sales CRM with lead pipelines, role-based access and KPI dashboards.",
       "metric": "100K+ leads",
-      "proof": "+60% agent response · +25% conversion",
+      "proof": "+60% agent response \u00b7 +25% conversion",
       "icons": [
         [
           "react",
@@ -471,10 +444,10 @@
     {
       "n": "04",
       "title": "Landing Page Builder",
-      "meta": "MARKETING TOOL · SAVE MAX",
+      "meta": "MARKETING TOOL \u00b7 SAVE MAX",
       "desc": "Drag-and-drop builder so marketing could ship pages without a developer.",
       "metric": "+30% lead capture",
-      "proof": "15+ campaign pages · A/B testing hooks",
+      "proof": "15+ campaign pages \u00b7 A/B testing hooks",
       "icons": [
         [
           "react",
@@ -494,5 +467,6 @@
         ]
       ]
     }
-  ]
+  ],
+  "experienceYears": 3
 }

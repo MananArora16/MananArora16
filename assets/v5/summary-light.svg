@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="462" viewBox="0 0 880 462" role="img" font-family="-apple-system,'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8839EF"/><stop offset="0.55" stop-color="#1E66F5"/><stop offset="1" stop-color="#179299"/>
+  </linearGradient>
+  <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8839EF"/><stop offset="1" stop-color="#EA76CB"/>
+  </linearGradient>
+  <clipPath id="cardClip"><rect x="24" y="12" width="832" height="438" rx="20"/></clipPath>
+</defs>
+<style>
+  .fade{animation:fadeUp .7s ease both}
+  .blob{animation:drift 14s ease-in-out infinite alternate}
+  .floaty{animation:floaty 7s ease-in-out infinite alternate}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(26px,14px)}}
+  @keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cardClip)">
+  <rect x="24" y="12" width="832" height="438" fill="#EFF1F5"/>
+  <rect x="24" y="12" width="832" height="438" fill="url(#wash)" opacity="0.1"/>
+  <circle class="blob" cx="114" cy="-18" r="190" fill="#8839EF" opacity="0.08"/>
+  <circle class="blob" cx="786" cy="490" r="210" fill="#179299" opacity="0.08"/>
+  <rect x="24" y="12" width="832" height="3" fill="url(#accentGrad)"/>
+  <g class="fade" style="animation-delay:0s">
+  <text x="64" y="66" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11.5" letter-spacing="2.5" fill="#8839EF">ABOUT</text>
+  <text x="64" y="106" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#4C4F69">Professional Summary</text>
+  <text x="816" y="106" text-anchor="end" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11.5" letter-spacing="1.5" fill="#6C6F85">THE SHORT VERSION</text>
+  <line x1="64" y1="126" x2="816" y2="126" stroke="#CCD0DA" stroke-opacity="0.9"/>
+  <rect x="64" y="125" width="56" height="2.5" rx="1.25" fill="#8839EF"/>
+</g>
+  <g class="fade" style="animation-delay:0.1s"><text x="64" y="166" font-size="16" fill="#4C4F69"><tspan>Software developer with </tspan><tspan fill="#8839EF" font-weight="700">3 years</tspan><tspan> of experience</tspan></text>
+<text x="64" y="192" font-size="16" fill="#4C4F69"><tspan>building production web applications with </tspan><tspan fill="#1E66F5" font-weight="700">React,</tspan></text>
+<text x="64" y="218" font-size="16" fill="#4C4F69"><tspan fill="#1E66F5" font-weight="700">Next.js, Vue and Nuxt</tspan><tspan>. I specialise in the part</tspan></text>
+<text x="64" y="244" font-size="16" fill="#4C4F69"><tspan>users actually feel — </tspan><tspan fill="#179299" font-weight="700">performance, SEO</tspan><tspan> and</tspan></text>
+<text x="64" y="270" font-size="16" fill="#4C4F69"><tspan fill="#179299" font-weight="700">component systems</tspan><tspan> that scale.</tspan></text>
+
+<text x="64" y="322" font-size="16" fill="#4C4F69"><tspan>At </tspan><tspan fill="#7287FD" font-weight="700">Webreinvent</tspan><tspan> I build Nuxt 4 platforms on an</tspan></text>
+<text x="64" y="348" font-size="16" fill="#4C4F69"><tspan>atomic component library used across </tspan><tspan fill="#FE640B" font-weight="700">50+ pages</tspan><tspan>;</tspan></text>
+<text x="64" y="374" font-size="16" fill="#4C4F69"><tspan>before that, at </tspan><tspan fill="#7287FD" font-weight="700">Save Max</tspan><tspan>, I built a React CRM</tspan></text>
+<text x="64" y="400" font-size="16" fill="#4C4F69"><tspan>running a </tspan><tspan fill="#40A02B" font-weight="700">100,000+ lead</tspan><tspan> pipeline.</tspan></text></g>
+  <line x1="552" y1="150" x2="552" y2="410" stroke="#CCD0DA" stroke-opacity="0.9"/>
+  <g class="fade" style="animation-delay:0.15s">
+      <text x="568" y="164" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.8" fill="#6C6F85">LOCATION</text>
+      <text x="568" y="188" font-size="15" font-weight="600" fill="#4C4F69">Gurugram, India</text>
+      <line x1="568" y1="202" x2="816" y2="202" stroke="#CCD0DA" stroke-opacity="0.9"/>
+    </g>
+<g class="fade" style="animation-delay:0.22s">
+      <text x="568" y="216" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.8" fill="#6C6F85">CURRENT ROLE</text>
+      <text x="568" y="240" font-size="15" font-weight="600" fill="#4C4F69">Software Developer, Webreinvent</text>
+      <line x1="568" y1="254" x2="816" y2="254" stroke="#CCD0DA" stroke-opacity="0.9"/>
+    </g>
+<g class="fade" style="animation-delay:0.29000000000000004s">
+      <text x="568" y="268" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.8" fill="#6C6F85">EXPERIENCE</text>
+      <text x="568" y="292" font-size="15" font-weight="600" fill="#4C4F69">3 years</text>
+      <line x1="568" y1="306" x2="816" y2="306" stroke="#CCD0DA" stroke-opacity="0.9"/>
+    </g>
+<g class="fade" style="animation-delay:0.36s">
+      <text x="568" y="320" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.8" fill="#6C6F85">FOCUS</text>
+      <text x="568" y="344" font-size="15" font-weight="600" fill="#4C4F69">Performance · SEO · UI systems</text>
+      <line x1="568" y1="358" x2="816" y2="358" stroke="#CCD0DA" stroke-opacity="0.9"/>
+    </g>
+<g class="fade" style="animation-delay:0.43000000000000005s">
+      <text x="568" y="372" font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.8" fill="#6C6F85">EDUCATION</text>
+      <text x="568" y="396" font-size="15" font-weight="600" fill="#4C4F69">B.Tech CSE · 8.37 CGPA</text>
+      
+    </g>
+</g>
+<rect x="24" y="12" width="832" height="438" rx="20" fill="none" stroke="#CCD0DA" stroke-opacity="0.9"/>
+</svg>
