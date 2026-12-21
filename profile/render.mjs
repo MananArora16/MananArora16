@@ -10,29 +10,16 @@ import { ICONS, LINKEDIN } from "./icons.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 
-// "MA" monogram: M formed of contribution squares, A nested inside it —
-// the M's centre V-point becomes the A's apex. 18x18 pixel grid,
-// M = red shades, A = contrasting fill per theme. No border/background.
-const MA_GRID = [
-  "MMMMM........MMMMM",
-  "MMM.MM......MM.MMM",
-  "MMM..MM....MM..MMM",
-  "MMM...MM..MM...MMM",
-  "MMM....MMMM....MMM",
-  "MMM.....AA.....MMM",
-  "MMM....AAAA....MMM",
-  "MMM...AA..AA...MMM",
-  "MMM...AA..AA...MMM",
-  "MMM..AA....AA..MMM",
-  "MMM..AA....AA..MMM",
-  "MMM..AA....AA..MMM",
-  "MMM.AAAAAAAAAA.MMM",
-  "MMM.AA......AA.MMM",
-  "MMM.AA......AA.MMM",
-  "MMM.AA......AA.MMM",
-  "MMM.AA......AA.MMM",
-  "MMM.AA......AA.MMM",
-];
+// "MA" monogram, interwoven like Manan's reference: thin-stroke M
+// (outer stems, diagonals to a centre V) overlapped by a thin-stroke A
+// (centre apex, legs crossing the M diagonals, woven over on the left
+// crossing and under on the right). Strokes traced as pixel squares on
+// a 44x34 grid, ~2-cell stroke. M = red shades, A = contrasting fill
+// per theme. No border/background.
+const MA_W = 44, MA_H = 34;
+const MA_M = [[[2, 32], [2, 2]], [[2, 2], [22, 21]], [[22, 21], [42, 2]], [[42, 2], [42, 32]]];
+const MA_A = [[[9, 32], [22, 3]], [[22, 3], [35, 32]]];
+const MA_CROSS_L = [16.3, 15.6], MA_CROSS_R = [27.7, 15.6];
 
 const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
 const MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace";
@@ -112,25 +99,41 @@ function heading(t, title, note) {
   return out;
 }
 
+function segDist(px, py, [ax, ay], [bx, by]) {
+  const dx = bx - ax, dy = by - ay;
+  const s = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)));
+  return Math.hypot(px - (ax + s * dx), py - (ay + s * dy));
+}
+
 function monogram(t) {
-  // Same footprint the pixel portrait had: x48 y42, 212x212.
-  d(); // keep downstream build-in delays identical to the portrait version
-  const pitch = 212 / 18, cell = 10;
+  // Same footprint as before: x48 y42, 212x212; the woven mark is wider
+  // than tall, so it is centred vertically inside that square.
+  d(); // keep downstream build-in delays identical to previous versions
+  const pitch = 212 / MA_W, cell = 4.1;
+  const oy = 42 + (212 - MA_H * pitch) / 2;
   let out = "";
-  MA_GRID.forEach((row, y) => {
-    [...row].forEach((ch, x) => {
-      if (ch === ".") return;
+  for (let y = 0; y < MA_H; y++) {
+    for (let x = 0; x < MA_W; x++) {
+      const px = x + 0.5, py = y + 0.5;
+      let inM = Math.min(...MA_M.map(([a, b]) => segDist(px, py, a, b))) <= 0.95;
+      let inA = Math.min(...MA_A.map(([a, b]) => segDist(px, py, a, b))) <= 0.95;
+      // Woven crossings: A passes over M on the left, under on the right —
+      // suppress the under-stroke near each crossing to leave a small gap.
+      if (Math.hypot(px - MA_CROSS_L[0], py - MA_CROSS_L[1]) < 1.85) inM = false;
+      if (Math.hypot(px - MA_CROSS_R[0], py - MA_CROSS_R[1]) < 1.85) inA = false;
+      if (!inM && !inA) continue;
+      const ch = inM && inA ? (x < 22 ? "A" : "M") : inM ? "M" : "A";
       let fill;
       if (ch === "A") fill = t.aFill;
       else if ((x + 2 * y) % 13 === 0) fill = t.levels[3];
       else if ((2 * x + y) % 17 === 0) fill = t.levels[1];
       else fill = t.accent;
-      const twinkle = ch === "M" && (x + 3 * y) % 11 === 0;
-      const cls = twinkle ? ` class="t" style="--d:${(0.3 + y * 0.18).toFixed(2)}"`
-                          : ` class="b" style="--d:${(0.07 + y * 0.055 + x * 0.012).toFixed(2)}"`;
-      out += `<rect${cls} x="${(48 + x * pitch).toFixed(2)}" y="${(42 + y * pitch).toFixed(2)}" width="${cell}" height="${cell}" rx="2.2" fill="${fill}"/>`;
-    });
-  });
+      const twinkle = ch === "M" && (x + 3 * y) % 23 === 0;
+      const cls = twinkle ? ` class="t" style="--d:${(0.3 + y * 0.12).toFixed(2)}"`
+                          : ` class="b" style="--d:${(0.07 + y * 0.028 + Math.abs(x - 22) * 0.006).toFixed(2)}"`;
+      out += `<rect${cls} x="${(48 + x * pitch).toFixed(2)}" y="${(oy + y * pitch).toFixed(2)}" width="${cell}" height="${cell}" rx="0.9" fill="${fill}"/>`;
+    }
+  }
   return out;
 }
 
