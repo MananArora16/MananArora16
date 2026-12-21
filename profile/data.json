@@ -1,0 +1,37 @@
+{
+  "contributions": {
+    "currentStreak": null,
+    "longestStreak": 18,
+    "note": "Sample data \u2014 updates daily via Actions",
+    "sample": true,
+    "total": null,
+    "weeks": []
+  },
+  "languages": [
+    {
+      "name": "JavaScript",
+      "percent": 50
+    },
+    {
+      "name": "CSS",
+      "percent": 30
+    },
+    {
+      "name": "TypeScript",
+      "percent": 10
+    },
+    {
+      "name": "HTML",
+      "percent": 10
+    }
+  ],
+  "source": "Initial verified data via GitHub connector; refreshed daily by GitHub Actions",
+  "stats": {
+    "followers": 2,
+    "following": 2,
+    "issuesAuthored": 0,
+    "publicRepos": 11,
+    "stars": 0
+  },
+  "updatedAt": "2026-12-21"
+}
