@@ -36,9 +36,9 @@
   "location": "Gurugram, India",
   "name": "Manan Arora",
   "portrait": {
-    "type": "photo",
+    "type": "pixelated-photo",
     "file": "profile/avatar.jpg",
-    "note": "Embedded base64 in banner SVGs by render.mjs; avatar.jpg itself is binary and need not be pushed for the README to display, but keep it in the repo if regenerating via Actions."
+    "note": "Pixelated to 48x48 with PIL, embedded base64 in profile/render.mjs and header SVGs; no border/background panel. avatar.jpg binary need not be pushed."
   },
   "previousRole": "Frontend Developer at Save Max Real Estate Brokerage",
   "projects": [
@@ -470,11 +470,12 @@
     }
   ],
   "experienceYears": 3,
-  "version": "v6",
+  "version": "v7",
   "sections": [
-    "banner",
-    "about",
+    "header",
+    "career",
     "stack",
-    "projects"
+    "projects",
+    "links"
   ]
 }
